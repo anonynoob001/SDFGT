@@ -1,0 +1,32 @@
+	     REIDOSCRIPT.COM
+===========OBRIGADO PELA COMPRA===========
+
+===========TUTORIAL DE INSTALAÇÃO===========
+1. Abrir o arquivo inc.config.php e alterar as linhas 
+27 á 31
+58 á 71
+80 e 81
+89 e 90
+
+2. abrir o arquivo conexxao.php e alterar a linhas 4 inserindo os dados de acesso do seu banco de dados
+
+3. No cpanel criar uma cron com o 
+comando: curl -s https://seulink.com/jogos.php
+Com configuração de atualização de 1 vez por dia
+
+Criar outra cron com o
+comando: curl -s https://seulink.com/cron/jogos/resultados
+Com configuração de atualização de 1 vez a cada 1 minuto
+
+COMO ALTERAR O LAYOUT PRINCIAL
+Alterar a linha 99 do arquivo inc.config.php para ex:
+Layout 1 = site1
+Layout 2 = site2
+Layout 3 = site3
+
+Login e senha Padrão
+admin = 123456
+Após fazer login acessar o link Para acessar o Back-end https://seulink.com/admin/
+
+	     REIDOSCRIPT.COM
+===========OBRIGADO PELA COMPRA===========
